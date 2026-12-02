@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.apk
+*.aab
+.DS_Store
+Thumbs.db

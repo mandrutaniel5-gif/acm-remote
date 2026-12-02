@@ -1,0 +1,15 @@
+{
+  "name": "acm-remote",
+  "version": "1.0.0",
+  "description": "ACM Remote",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp src/index.html dist/index.html"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
+    "typescript": "^7.0.2"
+  }
+}
